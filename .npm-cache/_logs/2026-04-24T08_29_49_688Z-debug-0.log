@@ -1,0 +1,20 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\manch\OneDrive\Documents\Stack_Project\reading_logs\.npmrc
+5 silly config load:file:C:\Users\manch\.npmrc
+6 silly config load:file:C:\Users\manch\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install express mongoose bcrypt jsonwebtoken cors dotenv
+8 verbose argv "install" "express" "mongoose" "bcrypt" "jsonwebtoken" "cors" "dotenv" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\manch\OneDrive\Documents\Stack_Project\reading_logs\.npm-cache\_logs\2026-04-24T08_29_49_688Z-
+10 verbose logfile C:\Users\manch\OneDrive\Documents\Stack_Project\reading_logs\.npm-cache\_logs\2026-04-24T08_29_49_688Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest express@*
+15 silly packumentCache full:https://registry.npmjs.org/express cache-miss
+16 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with ETIMEDOUT
+17 http fetch GET https://registry.npmjs.org/express attempt 1 failed with ETIMEDOUT
+18 http fetch GET https://registry.npmjs.org/npm attempt 2 failed with ENETUNREACH
+19 http fetch GET https://registry.npmjs.org/express attempt 2 failed with ENETUNREACH
